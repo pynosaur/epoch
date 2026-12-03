@@ -1,0 +1,5 @@
+name: epoch
+version: 0.1.0
+author: @spacemany2k38
+description: Convert between Unix timestamps and human-readable dates
+type: cli-tool
